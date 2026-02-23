@@ -1,0 +1,647 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despertar Fênix | Destrave Sua Voz e Sua Liderança</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#7F3C53',
+                            rose: '#BF768D',
+                            blue: '#7593CC',
+                            cream: '#EDE9E1',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .cta-glow {
+            box-shadow: 0 10px 20px rgba(127, 60, 83, 0.3);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .cta-glow:hover {
+            box-shadow: 0 15px 30px rgba(127, 60, 83, 0.5);
+            transform: translateY(-3px) scale(1.02);
+        }
+        .bg-pattern {
+            background-color: #EDE9E1;
+            background-image: radial-gradient(#BF768D 0.5px, transparent 0.5px), radial-gradient(#BF768D 0.5px, #EDE9E1 0.5px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+            opacity: 0.12;
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 ratio */
+            height: 0;
+            overflow: hidden;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="bg-brand-cream text-gray-800 font-sans leading-relaxed">
+
+    <!-- SEÇÃO 1: HERO (A GRANDE PROMESSA) -->
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-12 px-4">
+        <div class="absolute inset-0 z-0 bg-pattern"></div>
+        <div class="container mx-auto grid lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="text-center lg:text-left space-y-8 animate-fade-in-up">
+                <span class="inline-block px-4 py-1.5 bg-brand-rose text-white text-xs font-bold tracking-[0.2em] uppercase rounded-full shadow-md">O Único Método com Planner + E-book</span>
+                <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl text-brand-dark font-black leading-tight text-balance">
+                    Despertar Fênix: <span class="text-brand-rose italic block md:inline">90 dias para a sua Voz de Liderança.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed">
+                    Um método prático que une Planner e E-book para guiar você a destravar sua voz e conquistar a liderança profissional com confiança inabalável - sem medo do julgamento e sem autossabotagem.
+                </p>
+                <div class="pt-6">
+                    <a href="#precos" class="cta-glow inline-block bg-brand-dark text-white font-extrabold text-xl py-6 px-12 rounded-2xl uppercase tracking-wider text-center w-full sm:w-auto">
+                        SIM! QUERO DESTRAVAR MINHA VOZ AGORA
+                    </a>
+                    <p class="mt-4 text-sm text-brand-dark font-semibold opacity-60">
+                        <i class="fas fa-check-circle mr-2"></i> Acesso imediato após o pagamento
+                    </p>
+                </div>
+            </div>
+            <div class="flex justify-center lg:justify-end relative">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-brand-rose to-brand-dark rounded-[2.5rem] blur opacity-25 group-hover:opacity-40 transition duration-1000 group-hover:duration-200"></div>
+                    <!-- IMAGEM DA AUTORA E PRODUTOS -->
+                    <div class="relative bg-white rounded-[2.5rem] p-2 shadow-2xl overflow-hidden border border-brand-cream">
+                        <img src="https://i.postimg.cc/0Q2RNpHT/Gemini-Generated-Image-jamm8vjamm8vjamm.png" 
+                             alt="Fabiana Dias e Combo Despertar Fênix" 
+                             class="rounded-[2rem] w-full max-w-lg h-auto object-cover transform transition duration-700 hover:scale-105">
+                    </div>
+                    <!-- Badge Flutuante -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-brand-cream hidden md:block">
+                        <p class="text-brand-dark font-black text-center leading-tight">
+                            <span class="text-brand-rose text-3xl block">90 DIAS</span>
+                            PARA MUDAR TUDO
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEÇÃO 2: PROBLEMA/DORES -->
+    <section class="py-24 bg-white px-4">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16 space-y-4">
+                <h2 class="font-serif text-3xl md:text-4xl text-brand-dark font-black leading-tight">
+                    Você sente que sua carreira está travada por um desses motivos?
+                </h2>
+                <div class="w-20 h-1 bg-brand-rose mx-auto rounded-full"></div>
+            </div>
+            <div class="grid gap-8">
+                <div class="flex gap-6 items-start bg-brand-cream/40 p-10 rounded-[2rem] border-l-8 border-brand-dark hover:shadow-lg transition">
+                    <div class="bg-brand-dark text-white p-4 rounded-2xl shrink-0 shadow-lg">
+                        <i class="fas fa-comment-slash text-2xl"></i>
+                    </div>
+                    <p class="text-xl text-gray-700 leading-relaxed font-medium">
+                        Você entra em reuniões com ideias brilhantes, mas a voz trava na garganta na hora de falar, deixando que outras pessoas levem o crédito pelo seu talento.
+                    </p>
+                </div>
+                <div class="flex gap-6 items-start bg-brand-cream/40 p-10 rounded-[2rem] border-l-8 border-brand-rose hover:shadow-lg transition">
+                    <div class="bg-brand-rose text-white p-4 rounded-2xl shrink-0 shadow-lg">
+                        <i class="fas fa-book-open text-2xl"></i>
+                    </div>
+                    <p class="text-xl text-gray-700 leading-relaxed font-medium">
+                        Você já leu dezenas de livros sobre empoweramento, mas na hora H, a insegurança volta. A teoria nunca vira prática e você continua no mesmo lugar.
+                    </p>
+                </div>
+                <div class="flex gap-6 items-start bg-brand-cream/40 p-10 rounded-[2rem] border-l-8 border-brand-blue hover:shadow-lg transition">
+                    <div class="bg-brand-blue text-white p-4 rounded-2xl shrink-0 shadow-lg">
+                        <i class="fas fa-user-secret text-2xl"></i>
+                    </div>
+                    <p class="text-xl text-gray-700 leading-relaxed font-medium">
+                        A Síndrome da Impostora sussurra que você é uma fraude, fazendo você recuar e se esconder, mesmo sabendo que tem potencial para muito mais.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 3: APRESENTAÇÃO DA SOLUÇÃO + VÍDEO -->
+    <section class="py-24 px-4 bg-brand-dark text-white">
+        <div class="container mx-auto">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="order-2 lg:order-1 relative">
+                    <div class="absolute -inset-4 bg-brand-rose/20 blur-3xl rounded-full"></div>
+                    <div class="grid md:grid-cols-12 gap-6 items-center">
+                        <!-- VÍDEO DA SOLUÇÃO -->
+                        <div class="md:col-span-8 space-y-2">
+                            <div class="relative bg-white/5 rounded-[2.5rem] p-3 shadow-2xl overflow-hidden border-4 border-white/10">
+                                <div class="video-container rounded-[1.8rem] overflow-hidden">
+                                    <iframe 
+                                        src="https://player.vimeo.com/video/1166000849?h=791e2b4d24&color=BF768D&title=0&byline=0&portrait=0" 
+                                        frameborder="0" 
+                                        allow="autoplay; fullscreen; picture-in-picture" 
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                            </div>
+                            <p class="text-center font-bold text-brand-rose uppercase text-xs tracking-widest">Planner</p>
+                        </div>
+                        <!-- IMAGENS ADICIONAIS -->
+                        <div class="md:col-span-4 space-y-6">
+                            <div class="space-y-2">
+                                <div class="relative group">
+                                    <div class="absolute -inset-1 bg-brand-rose/20 rounded-[2rem] blur opacity-25"></div>
+                                    <img src="https://i.postimg.cc/4NbcsBmW/Gemini-Generated-Image-h44os0h44os0h44o.png" 
+                                         alt="Combo Despertar Fênix" 
+                                         class="relative rounded-[2rem] w-full h-auto shadow-xl border border-white/10 transform transition duration-500 hover:scale-105">
+                                </div>
+                                <p class="text-center font-bold text-brand-rose uppercase text-xs tracking-widest">Páginas do E-book</p>
+                            </div>
+                            <div class="space-y-2">
+                                <div class="relative group">
+                                    <div class="absolute -inset-1 bg-brand-rose/20 rounded-[2rem] blur opacity-25"></div>
+                                    <img src="https://i.postimg.cc/jd4688X8/Whats-App-Image-2026-02-23-at-11-25-36.jpg" 
+                                         alt="Detalhe do Planner" 
+                                         class="relative rounded-[2rem] w-full h-auto shadow-xl border border-white/10 transform transition duration-500 hover:scale-105">
+                                </div>
+                                <p class="text-center font-bold text-brand-rose uppercase text-xs tracking-widest">Mapas Mentais Ilustrativos</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center md:text-left mt-6 text-brand-rose font-semibold italic text-sm">
+                        <i class="fas fa-play-circle mr-2"></i> Veja como o método funciona na prática
+                    </p>
+                </div>
+                <div class="order-1 lg:order-2 space-y-8">
+                    <h2 class="font-serif text-4xl md:text-5xl font-black">Apresentando o Combo <span class="text-brand-rose italic">Despertar Fênix</span></h2>
+                    <p class="text-xl leading-relaxed text-gray-300 font-light text-balance">
+                        O Despertar Fênix não é apenas mais um livro para pegar pó na sua estante. É um <span class="text-white font-bold">sistema integrado de transformação</span>.
+                    </p>
+                    <p class="text-xl leading-relaxed text-gray-300 font-light">
+                        Unimos a profundidade estratégica de um E-book com a ação guiada de um Planner de 90 dias. É o <strong class="text-brand-cream">"mapa do tesouro"</strong> para mulheres que cansaram de se sabotar e estão prontas para renascer profissionalmente.
+                    </p>
+                    <p class="text-xl leading-relaxed text-gray-300 font-light">
+                        Nesse Planner contém 10 Mapas Mentais ilustrativos para visualizar e memorizar informações relevantes para você colocar em prática.
+                    </p>
+                    <div class="pt-4">
+                        <a href="#metodologia" class="inline-flex items-center gap-3 text-brand-rose font-bold text-lg group">
+                            Descubra a metodologia: <i class="fas fa-arrow-down group-hover:translate-y-2 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOVA SEÇÃO: A METODOLOGIA (PÓS SEÇÃO 3) -->
+    <section id="metodologia" class="py-24 px-4 bg-white relative overflow-hidden">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-20 space-y-4">
+                <span class="text-brand-rose font-bold uppercase tracking-widest text-sm">O Método Despertar Fênix</span>
+                <h2 class="font-serif text-3xl md:text-5xl text-brand-dark font-black leading-tight text-balance">A Jornada dos 3 Pilares do Despertar</h2>
+                <div class="w-20 h-1 bg-brand-rose mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-brand-cream/30 p-10 rounded-[3rem] border border-brand-cream flex flex-col items-center text-center space-y-6 hover:bg-white hover:shadow-xl transition-all duration-500">
+                    <div class="w-20 h-20 bg-brand-dark text-white rounded-3xl flex items-center justify-center shadow-lg transform -rotate-3">
+                        <i class="fas fa-eye text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-dark">Consciência</h3>
+                    <p class="text-gray-600 leading-relaxed font-medium">Mapeie as raízes da autossabotagem e neutralize o medo do julgamento que impede você de brilhar.</p>
+                </div>
+                
+                <div class="bg-brand-cream/30 p-10 rounded-[3rem] border border-brand-cream flex flex-col items-center text-center space-y-6 hover:bg-white hover:shadow-xl transition-all duration-500">
+                    <div class="w-20 h-20 bg-brand-rose text-white rounded-3xl flex items-center justify-center shadow-lg transform rotate-6">
+                        <i class="fas fa-bullhorn text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-dark">Sua Voz Única</h3>
+                    <p class="text-gray-600 leading-relaxed font-medium">Desenvolva uma comunicação assertiva e estratégica, aprendendo a se posicionar com autoridade sem perder sua essência.</p>
+                </div>
+
+                <div class="bg-brand-cream/30 p-10 rounded-[3rem] border border-brand-cream flex flex-col items-center text-center space-y-6 hover:bg-white hover:shadow-xl transition-all duration-500">
+                    <div class="w-20 h-20 bg-brand-blue text-white rounded-3xl flex items-center justify-center shadow-lg transform -rotate-2">
+                        <i class="fas fa-crown text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-dark">Liderança de Impacto</h3>
+                    <p class="text-gray-600 leading-relaxed font-medium">Assuma o controle da sua carreira e lidere projetos e pessoas com a confiança de quem conhece seu verdadeiro valor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 4: COMO O PLANNER E O E-BOOK TRABALHAM JUNTOS -->
+    <section id="planner-section" class="py-24 px-4 bg-brand-cream/20">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-20 space-y-4">
+                <h2 class="font-serif text-3xl md:text-5xl text-brand-dark font-black leading-tight text-balance">Como o Planner e o E-book Trabalham Juntos</h2>
+                <div class="w-20 h-1 bg-brand-rose mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- E-book -->
+                <div class="group p-0 rounded-[3rem] bg-white border border-brand-cream/50 flex flex-col overflow-hidden hover:shadow-2xl transition-all duration-500">
+                    <div class="w-full aspect-video overflow-hidden">
+                        <img src="https://i.postimg.cc/q7FmD25W/Generatedimage-1771424404736.png" 
+                             alt="Capa do E-book Despertar Fênix" 
+                             class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    </div>
+                    <div class="p-10 flex flex-col">
+                        <div class="w-14 h-14 bg-brand-rose text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg">
+                            <i class="fas fa-book-open text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-brand-dark mb-4">A Fundamentação Teórica</h3>
+                        <p class="text-gray-700 leading-relaxed font-medium">
+                            Este E-book é a fundamentação teórica: ele apresenta o conhecimento necessário para você entender a jornada de transformação e os conceitos fundamentais para libertar sua voz de liderança. Cada capítulo representa uma das fases do método, desenvolvendo o conteúdo para que você possa refletir, se aprofundar e mudar suas perspectivas.
+                        </p>
+                    </div>
+                </div>
+                <!-- Planner -->
+                <div class="group p-0 rounded-[3rem] bg-white border border-brand-cream/50 flex flex-col overflow-hidden hover:shadow-2xl transition-all duration-500">
+                    <div class="w-full aspect-video overflow-hidden">
+                        <img src="https://i.postimg.cc/dthbqt8k/Planner-1.png" 
+                             alt="Planner Despertar Fênix por dentro" 
+                             class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    </div>
+                    <div class="p-10 flex flex-col">
+                        <div class="w-14 h-14 bg-brand-blue text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg">
+                            <i class="fas fa-pencil-alt text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-brand-dark mb-4">A Prática Diária</h3>
+                        <p class="text-gray-700 leading-relaxed font-medium">
+                            Já o Planner Despertar Fênix é onde a teoria se torna prática. Ele funcionará como seu guia diário, contendo exercícios, reflexões e atividades que ajudam você a aplicar o que aprendeu neste e-book. É nele que as mudanças profundas acontecem, passo a passo, dia após dia, até que você veja os resultados concretos florescendo na sua fala, na sua postura e na sua liderança.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-brand-dark text-white p-12 rounded-[2.5rem] shadow-2xl relative overflow-hidden group">
+                <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:scale-110 transition-transform">
+                    <i class="fas fa-feather-alt text-9xl"></i>
+                </div>
+                <p class="text-xl md:text-2xl font-serif italic leading-relaxed text-center relative z-10 max-w-4xl mx-auto text-balance">
+                    "O planner e o e-book foram criados para caminhar juntos, como dois lados de uma mesma jornada. Não são ferramentas isoladas, mas sim complementares, desenhadas especialmente para mulheres que estão prontas para destravar sua voz, conquistar seu espaço e liderar com confiança e impacto."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 5: OFERTA (PLANO BÁSICO + BÔNUS) -->
+    <section id="precos" class="py-24 px-4 bg-brand-cream relative">
+        <div class="container mx-auto max-w-6xl">
+            <div class="bg-white rounded-[4rem] shadow-2xl overflow-hidden border border-brand-rose/10">
+                <div class="grid lg:grid-cols-5">
+                    <div class="lg:col-span-3 p-12 lg:p-20 space-y-10">
+                        <!-- Imagem do Combo Adicionada -->
+                        <div class="rounded-3xl overflow-hidden shadow-lg border border-brand-cream">
+                            <img src="https://i.postimg.cc/65RftDmK/Gemini-Generated-Image-xnfi4xnfi4xnfi4x.png" 
+                                 alt="Combo Despertar Fênix" 
+                                 class="w-full h-auto object-cover max-h-[300px]">
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <span class="text-brand-rose font-bold uppercase tracking-widest text-sm">Oferta de Lançamento</span>
+                            <h2 class="font-serif text-4xl lg:text-5xl text-brand-dark font-black leading-tight">Comece Sua Transformação Agora</h2>
+                        </div>
+                        
+                        <div class="flex items-center gap-8 bg-brand-cream/30 p-8 rounded-3xl">
+                            <div class="text-center">
+                                <span class="block text-gray-400 text-lg line-through">R$ 297,00</span>
+                                <span class="block text-brand-dark text-5xl font-black">R$ 67,00</span>
+                            </div>
+                            <div class="h-16 w-px bg-brand-dark/10"></div>
+                            <p class="text-brand-dark font-bold text-lg">Acesso vitalício ao E-book + Planner Digital</p>
+                        </div>
+
+                        <a href="#" class="cta-glow block bg-brand-rose text-white text-center font-black py-7 rounded-2xl text-xl uppercase tracking-widest">
+                            QUERO MEU COMBO COM DESCONTO
+                        </a>
+                        
+                        <div class="flex justify-center items-center gap-8 opacity-40 grayscale">
+                            <i class="fab fa-cc-visa text-3xl"></i>
+                            <i class="fab fa-cc-mastercard text-3xl"></i>
+                            <i class="fas fa-barcode text-3xl"></i>
+                            <i class="fas fa-shield-alt text-3xl"></i>
+                        </div>
+                    </div>
+                    <!-- BÔNUS EXCLUSIVOS -->
+                    <div class="lg:col-span-2 bg-brand-dark p-12 lg:p-20 text-white space-y-10">
+                        <h3 class="text-2xl font-bold text-brand-rose border-b border-white/10 pb-6">Leve estes Bônus Grátis:</h3>
+                        <ul class="space-y-14">
+                            <li class="flex gap-5">
+                                <i class="fas fa-gift text-brand-rose text-xl mt-1"></i>
+                                <div class="space-y-4">
+                                    <div>
+                                        <span class="font-bold block text-lg mb-2">Infográfico Despertar 90 Dias</span>
+                                        <p class="text-white text-lg mt-2 leading-relaxed font-medium">Um mapa visual da sua jornada para colar na parede e nunca perder o foco do seu progresso.</p>
+                                        <span class="text-white text-lg font-extrabold uppercase mt-2 block tracking-tight">(Valor: R$ 47,00 - Grátis)</span>
+                                    </div>
+                                    <img src="https://i.postimg.cc/nrxBzLWy/unnamed.png" alt="Visualização Infográfico" class="rounded-xl border border-white/10 shadow-md max-w-[240px] h-auto object-cover transform hover:scale-105 transition duration-500">
+                                </div>
+                            </li>
+                            <li class="flex gap-5">
+                                <i class="fas fa-gift text-brand-rose text-xl mt-1"></i>
+                                <div class="space-y-4">
+                                    <div>
+                                        <span class="font-bold block text-lg mb-2">Roteiros de Posicionamento Fênix</span>
+                                        <p class="text-white text-lg mt-2 leading-relaxed font-medium">Scripts prontos e adaptáveis para você saber exatamente o que dizer em reuniões difíceis, negociações e momentos de decisão.</p>
+                                        <span class="text-white text-lg font-extrabold uppercase mt-2 block tracking-tight">(Valor: R$ 97,00 - Grátis)</span>
+                                    </div>
+                                    <img src="https://i.postimg.cc/xTStJfm7/Roteiros-Posicionamento-Fenix-page-0001.jpg" alt="Visualização Roteiros" class="rounded-xl border border-white/10 shadow-md max-w-[240px] h-auto object-cover transform hover:scale-105 transition duration-500">
+                                </div>
+                            </li>
+                            <li class="flex gap-5">
+                                <i class="fas fa-gift text-brand-rose text-xl mt-1"></i>
+                                <div class="space-y-4">
+                                    <div>
+                                        <span class="font-bold block text-lg mb-2">Ritual Antissabotagem da Síndrome da Impostora</span>
+                                        <p class="text-white text-lg mt-2 leading-relaxed font-medium">Um Guia prático para os dias em que a insegurança bater forte, te trazendo de volta ao eixo em minutos.</p>
+                                        <span class="text-white text-lg font-extrabold uppercase mt-2 block tracking-tight">(Valor: R$ 67,00 - Grátis)</span>
+                                    </div>
+                                    <img src="https://i.postimg.cc/TPwXzqYj/unnamed-(1).png" alt="Visualização Ritual" class="rounded-xl border border-white/10 shadow-md max-w-[240px] h-auto object-cover transform hover:scale-105 transition duration-500">
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="pt-6 text-center">
+                            <p class="text-brand-rose font-black text-2xl animate-pulse tracking-tighter uppercase">+ DE R$ 200 EM PRESENTES</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 6: TESTEMUNHOS (PROVA SOCIAL) -->
+    <section class="py-24 px-4 bg-white relative">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16 space-y-4">
+                <span class="text-brand-rose font-bold uppercase tracking-widest text-sm">Prova Real</span>
+                <h2 class="font-serif text-3xl md:text-5xl text-brand-dark font-black">O que dizem as Fênix que já despertaram</h2>
+                <div class="w-20 h-1 bg-brand-rose mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-brand-cream/10 p-10 rounded-[2.5rem] border border-brand-cream/50 space-y-6 hover:shadow-xl transition duration-500">
+                    <div class="flex text-yellow-500 gap-1">
+                        <i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i>
+                    </div>
+                    <p class="text-gray-600 italic font-medium leading-relaxed">
+                        "O Despertar Fênix mudou minha postura na empresa. Pela primeira vez, apresentei um projeto para a diretoria sem tremer. O Planner é meu braço direito."
+                    </p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-brand-dark/5">
+                        <div class="w-12 h-12 rounded-full bg-brand-rose flex items-center justify-center text-white font-bold">A.R</div>
+                        <div>
+                            <p class="font-bold text-brand-dark">Amanda Rocha</p>
+                            <p class="text-xs text-gray-500">Gerente de Marketing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="bg-brand-cream/10 p-10 rounded-[2.5rem] border border-brand-cream/50 space-y-6 hover:shadow-xl transition duration-500">
+                    <div class="flex text-yellow-500 gap-1">
+                        <i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i>
+                    </div>
+                    <p class="text-gray-600 italic font-medium leading-relaxed">
+                        "Eu sempre deixava os outros falarem por mim. Com os roteiros e os exercícios diários, recuperei minha autoridade. Vale cada centavo!"
+                    </p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-brand-dark/5">
+                        <div class="w-12 h-12 rounded-full bg-brand-dark flex items-center justify-center text-white font-bold">C.M</div>
+                        <div>
+                            <p class="font-bold text-brand-dark">Camila Mendonça</p>
+                            <p class="text-xs text-gray-500">Empreendedora</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="bg-brand-cream/10 p-10 rounded-[2.5rem] border border-brand-cream/50 space-y-6 hover:shadow-xl transition duration-500">
+                    <div class="flex text-yellow-500 gap-1">
+                        <i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i><i class="fas fa-star text-sm"></i>
+                    </div>
+                    <p class="text-gray-600 italic font-medium leading-relaxed">
+                        "Simples, prático e direto ao ponto. O e-book abriu meus olhos e o planner me fez agir. Não é autoajuda barata, é estratégia real."
+                    </p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-brand-dark/5">
+                        <div class="w-12 h-12 rounded-full bg-brand-blue flex items-center justify-center text-white font-bold">L.S</div>
+                        <div>
+                            <p class="font-bold text-brand-dark">Luciana Silva</p>
+                            <p class="text-xs text-gray-500">Analista Sênior</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 7: POR QUE USAMOS A FÊNIX? (CONTEÚDO ATUALIZADO) -->
+    <section class="py-24 px-4 bg-white relative overflow-hidden">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative order-2 lg:order-1">
+                    <div class="absolute -inset-4 bg-brand-rose/10 blur-3xl rounded-full"></div>
+                    <div class="relative bg-brand-cream rounded-[3rem] p-2 shadow-2xl overflow-hidden border border-brand-cream">
+                        <!-- Nova imagem solicitada -->
+                        <img src="https://i.postimg.cc/QdCGNFtv/Fenix-macho-3.png" 
+                             alt="A Majestosa Ave Fênix" 
+                             class="rounded-[2.5rem] w-full max-w-md mx-auto h-auto object-cover aspect-square transform hover:scale-[1.03] transition duration-700">
+                    </div>
+                </div>
+                <div class="space-y-8 order-1 lg:order-2">
+                    <div class="space-y-2">
+                        <span class="text-brand-rose font-bold uppercase tracking-widest text-sm block">A Alma do Nosso Método</span>
+                        <h2 class="font-serif text-4xl lg:text-5xl text-brand-dark font-black leading-tight text-balance">
+                            Por que usamos a Fênix?
+                        </h2>
+                    </div>
+                    
+                    <div class="space-y-6 text-xl text-gray-700 leading-relaxed font-medium text-balance">
+                        <p>
+                            A Ave Fênix é um pássaro mitológico, que simboliza o renascimento, a imortalidade e a superação, sendo famosa por entrar em autocombustão e ressurgir das próprias cinzas.
+                        </p>
+                        <p class="italic text-brand-dark border-l-4 border-brand-rose pl-6 py-2">
+                            "É nesse ponto que a Fênix nos ensina algo fundamental: os desafios não são o fim — eles são o portal para a transformação."
+                        </p>
+                        <p>
+                            Assim como ela queima e renasce, você também pode utilizar as adversidades como combustível para se redescobrir. Transformar a dor em força, a dúvida em confiança, o silêncio em uma voz que impacta. <span class="text-brand-rose font-extrabold">Este é o início de um novo voo.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: QUEM SOU EU (A AUTORA) -->
+    <section id="sobre-mim" class="py-24 px-4 bg-brand-cream/10">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-2">
+                        <span class="text-brand-rose font-bold uppercase tracking-widest text-sm block">A mentora por trás do método</span>
+                        <h2 class="font-serif text-4xl lg:text-5xl text-brand-dark font-black leading-tight">Quem é Fabiana Dias?</h2>
+                        <div class="w-20 h-1 bg-brand-rose rounded-full"></div>
+                    </div>
+                    
+                    <div class="space-y-6 text-lg text-gray-700 leading-relaxed font-medium">
+                        <p>
+                            Prazer, sou a <strong>Fabiana Dias</strong> — Psicóloga, Mestre em Psicologia do Trabalho, Especialista em Oratória e palestrante há mais de 10 anos. Fundadora da <em>Construtores do Amanhã</em>, minha missão é ajudar mulheres a encontrarem sua voz, empreenderem com propósito e conquistarem seu espaço — no palco, nas reuniões e nos negócios.
+                        </p>
+                        <p>
+                            Amo palco, microfone e a energia transformadora de um grupo. Trabalho todos os dias para que mais mulheres sejam ouvidas, respeitadas e lembradas pelo impacto que geram.
+                        </p>
+                        <p>
+                            Sou separada, mãe de um adolescente e apaixonada por viajar (já encarei jornadas solo para a China e os EUA) — experiências que reforçaram minha coragem, minha presença e minha visão de mundo.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <h4 class="text-xl font-bold text-brand-dark border-l-4 border-brand-rose pl-4">O que eu faço (e por que isso importa para você)</h4>
+                        <ul class="space-y-4">
+                            <li class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-brand-rose mt-1"></i>
+                                <p class="text-gray-700 text-base">Palestras, treinamentos e mentorias focados em comunicação poderosa, presença de liderança e influência no C-Level.</p>
+                            </li>
+                            <li class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-brand-rose mt-1"></i>
+                                <p class="text-gray-700 text-base">Metodologias práticas e humanas para tirar você do improviso e colocar sua mensagem no centro das decisões.</p>
+                            </li>
+                            <li class="flex gap-3 items-start">
+                                <i class="fas fa-check-circle text-brand-rose mt-1"></i>
+                                <p class="text-gray-700 text-base">Direção clara para transformar conhecimento em confiança, clareza e autoridade.</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="space-y-6">
+                        <h4 class="text-xl font-bold text-brand-dark border-l-4 border-brand-rose pl-4">Credenciais que sustentam minha abordagem</h4>
+                        <ul class="space-y-4">
+                            <li class="flex gap-3 items-start">
+                                <i class="fas fa-graduation-cap text-brand-rose mt-1"></i>
+                                <p class="text-gray-700 text-base">Psicóloga e Mestre em Psicologia do Trabalho</p>
+                            </li>
+                            <li class="flex gap-3 items-start">
+                                <i class="fas fa-microphone-alt text-brand-rose mt-1"></i>
+                                <p class="text-gray-700 text-base">Especialista em Oratória e palestrante há +10 anos</p>
+                            </li>
+                            <li class="flex gap-3 items-start">
+                                <i class="fas fa-female text-brand-rose mt-1"></i>
+                                <p class="text-gray-700 text-base">Foco em empreendedorismo feminino e desenvolvimento de liderança.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-brand-rose/10 blur-3xl rounded-full"></div>
+                    <div class="relative bg-white rounded-[3rem] p-3 shadow-2xl overflow-hidden border border-brand-cream max-w-sm mx-auto">
+                        <img src="https://i.postimg.cc/bwkK9WBN/Fotos-imagem2-removebg-preview.png" 
+                             alt="Fabiana Dias" 
+                             class="rounded-[2.5rem] w-full h-auto object-cover aspect-[4/5] transform hover:scale-[1.02] transition duration-700">
+                    </div>
+                    <!-- Badge de Assinatura -->
+                    <div class="absolute -bottom-6 -right-6 bg-brand-dark text-white p-8 rounded-2xl shadow-xl border border-brand-rose/20">
+                        <p class="font-serif italic text-2xl">Fabiana Dias</p>
+                        <p class="text-xs uppercase tracking-widest font-bold text-brand-rose mt-1">Fundadora da Construtores do Amanhã</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 8: FAQ -->
+    <section class="py-24 px-4 bg-brand-cream/30">
+        <div class="container mx-auto max-w-3xl">
+            <div class="text-center mb-16 space-y-4">
+                <h2 class="font-serif text-3xl md:text-5xl text-brand-dark font-black">Perguntas Frequentes</h2>
+                <p class="text-gray-500 italic">Tudo o que você precisa saber para tomar sua decisão</p>
+            </div>
+            
+            <div class="space-y-4">
+                <details class="group bg-white rounded-3xl p-8 border border-brand-cream/50 shadow-sm cursor-pointer open:shadow-xl transition-all" open>
+                    <summary class="flex justify-between items-center font-bold text-xl text-brand-dark list-none">
+                        Sou muito tímida, esse método funciona para mim?
+                        <span class="group-open:rotate-180 transition-transform text-brand-rose"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="mt-6 text-gray-600 leading-relaxed text-lg">
+                        Com certeza. O Despertar Fênix não é sobre virar outra pessoa. É sobre encontrar a sua forma autêntica de liderar, respeitando sua essência introvertida, mas eliminando o medo que te paralisa.
+                    </div>
+                </details>
+
+                <details class="group bg-white rounded-3xl p-8 border border-brand-cream/50 shadow-sm cursor-pointer open:shadow-xl transition-all">
+                    <summary class="flex justify-between items-center font-bold text-xl text-brand-dark list-none">
+                        Para quem é exatamente este produto?
+                        <span class="group-open:rotate-180 transition-transform text-brand-rose"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="mt-6 text-gray-600 leading-relaxed text-lg">
+                        Para mulheres acima de 25 anos que já estão no mercado ou empreendendo e sentem que poderiam ir muito mais longe se tivessem mais autoconfiança e uma comunicação mais assertiva.
+                    </div>
+                </details>
+
+                <details class="group bg-white rounded-3xl p-8 border border-brand-cream/50 shadow-sm cursor-pointer open:shadow-xl transition-all">
+                    <summary class="flex justify-between items-center font-bold text-xl text-brand-dark list-none">
+                        Como recebo o acesso?
+                        <span class="group-open:rotate-180 transition-transform text-brand-rose"><i class="fas fa-chevron-down"></i></span>
+                    </summary>
+                    <div class="mt-6 text-gray-600 leading-relaxed text-lg">
+                        O acesso é imediato! Assim que o pagamento for confirmado, você receberá um e-mail com os links para download do E-book, Planner e bônus.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 9: FOOTER -->
+    <footer class="py-20 px-4 bg-brand-dark text-white text-center">
+        <div class="container mx-auto space-y-10">
+            <h2 class="font-serif text-3xl italic text-brand-rose tracking-wider">Despertar Fênix</h2>
+            <div class="flex justify-center gap-10 opacity-60">
+                <a href="#" class="hover:text-brand-rose transition-colors"><i class="fab fa-instagram text-2xl"></i></a>
+                <a href="#" class="hover:text-brand-rose transition-colors"><i class="fab fa-facebook text-2xl"></i></a>
+                <a href="#" class="hover:text-brand-rose transition-colors"><i class="fab fa-linkedin text-2xl"></i></a>
+            </div>
+            <div class="pt-10 border-t border-white/5 space-y-6">
+                <p class="text-xs opacity-40 tracking-[0.4em] uppercase font-bold">
+                    © 2025 - Despertar Fênix - Todos os direitos reservados
+                </p>
+                <div class="text-[10px] opacity-20 max-w-2xl mx-auto leading-relaxed uppercase tracking-widest">
+                    Este site não faz parte do Google ou Facebook. GOOGLE e FACEBOOK são marcas registradas.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante Mobile -->
+    <div class="fixed bottom-8 right-8 z-50 md:hidden">
+        <a href="#precos" class="bg-brand-rose text-white w-16 h-16 rounded-full shadow-2xl flex items-center justify-center animate-bounce border-4 border-white">
+            <i class="fas fa-shopping-cart"></i>
+        </a>
+    </div>
+
+</body>
+</html>
